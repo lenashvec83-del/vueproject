@@ -1,12 +1,27 @@
 <template>
     <header>
         <h1>
-            my first vue
+    {{ title }}
         </h1>
     </header>
 </template>
 <script>
 export default{
-    name:"HeaderComponent"
+    name:"HeaderComponent",
+    props:{
+        title:{
+            type:String,
+            required:true
+        }
+    }
 }
 </script>
+<style scoped>
+header{
+    background: #42b983;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    margin: 0px;
+}
+</style>
